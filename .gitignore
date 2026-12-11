@@ -1,0 +1,12 @@
+.venv/
+venv/
+__pycache__/
+*.pyc
+output/
+.env
+*.sqlite
+*.db
+*.csv
+*.xlsx
+*.pdf
+.tmp_mail/
