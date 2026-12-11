@@ -70,6 +70,6 @@ I'm not asking for charity — I'm looking for honest remote work, custom scrapi
 
 ### Support This Open-Source Project (Crypto Tips)
 If this tool saved you time or helped your business, tips are always appreciated:
-- **USDT (TRC-20):** `[ADD_YOUR_TRC20_ADDRESS]`
-- **USDT (BEP-20):** `[ADD_YOUR_BEP20_ADDRESS]`
-- **TON:** `[ADD_YOUR_TON_ADDRESS]`
+- **USDT (TRC-20):** `TBL2g5F4eS6VXBrec3pc4ZVMk2os7Jx1fx`
+- **USDT (BEP-20):** `0x4e5948c195bafbf0e9990bb72bd3dba8f7cb86f7`
+- **USDT (TON):** `UQC9FJ3J28LQo-Tu0yx4T2uzRUpoPVNflLAk_2SqnuCUOCkB`
